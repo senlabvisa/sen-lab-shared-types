@@ -7,6 +7,7 @@ describe('shared-types smoke', () => {
     expect(ROLE.STUDENT).toBe('student');
     expect(ROLE.TEACHER).toBe('teacher');
     expect(ROLE.ADMIN).toBe('admin');
+    expect(ROLE.SYSADMIN).toBe('sysadmin');
   });
 
   it('exposes SUBJECT values', () => {
