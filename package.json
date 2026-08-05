@@ -1,6 +1,7 @@
 {
   "name": "@senlabvisa/shared-types",
   "version": "0.1.0",
+  "packageManager": "pnpm@9.15.9",
   "description": "DTOs, enums et types partagés entre les microservices et le front Sen Lab Visa",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
